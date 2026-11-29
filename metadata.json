@@ -1,0 +1,6 @@
+{
+  "name": "AquaSpark WaveTech",
+  "description": "Coastal sustainability and ocean-energy startup concept created by Harish A S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
